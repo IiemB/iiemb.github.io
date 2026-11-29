@@ -44,14 +44,14 @@ SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.iikit/sileo.js
 
 Package: com.iiemb.nfctools
 Name: NFCTools
-Version: 0.7.15~beta+210
+Version: 0.7.16~beta+233
 Architecture: iphoneos-arm64
 Section: Applications
 Priority: optional
 Maintainer: IiemB <dev@local>
 Author: IiemB
 Depends: firmware (>= 15.0)
-Installed-Size: 7360
+Installed-Size: 7596
 Description: NFC diagnostics, virtual tag emulation and magic-card cloning
  Read and inspect NFC tags (UID, ATQA/SAK, NDEF, memory), save them to a local
  vault, emulate saved tags as virtual cards, and clone UIDs to magic cards.
@@ -60,24 +60,24 @@ Description: NFC diagnostics, virtual tag emulation and magic-card cloning
  The Control Center tiles and CLI come from the separate NFCTools Plus package,
  which depends on this one.
 Icon: https://iiemb.github.io/repo/assets/com.iiemb.nfctools/icon.png
-Filename: debs/NFCTools_0.7.15~beta+210_iphoneos-arm64.deb
-Size: 3492894
-MD5sum: ff4d607a6c6cf6ffeb82f833b0ce1443
-SHA1: 7ea431f823ce7225620be7c0d2c9374d8716e95a
-SHA256: 0eda90b517733b5feeb3b779649f076d6c5012f911a5c852eccfb8e8d95d2485
+Filename: debs/NFCTools_0.7.16~beta+233_iphoneos-arm64.deb
+Size: 3561410
+MD5sum: 811ac9c28118a2591baba4cb45c5227d
+SHA1: f79934aee1f8321d103bde0a4565f7618b299f51
+SHA256: f795ad02f09cab6ab15b1e30a9ca97b5dbe258d7bf05523ee2e2c41a74846c8f
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctools/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctools/sileo.json
 
 Package: com.iiemb.nfctools
 Name: NFCTools
-Version: 0.7.15~beta+210
+Version: 0.7.16~beta+233
 Architecture: iphoneos-arm64e
 Section: Applications
 Priority: optional
 Maintainer: IiemB <dev@local>
 Author: IiemB
 Depends: firmware (>= 15.0)
-Installed-Size: 7360
+Installed-Size: 7596
 Description: NFC diagnostics, virtual tag emulation and magic-card cloning
  Read and inspect NFC tags (UID, ATQA/SAK, NDEF, memory), save them to a local
  vault, emulate saved tags as virtual cards, and clone UIDs to magic cards.
@@ -86,17 +86,17 @@ Description: NFC diagnostics, virtual tag emulation and magic-card cloning
  The Control Center tiles and CLI come from the separate NFCTools Plus package,
  which depends on this one.
 Icon: https://iiemb.github.io/repo/assets/com.iiemb.nfctools/icon.png
-Filename: debs/NFCTools_0.7.15~beta+210_iphoneos-arm64e.deb
-Size: 3492850
-MD5sum: 464a8b5dbc860386d05d9433c76e0b36
-SHA1: df1e4bb04ab19c5e0229073f14819f4fa0836b9b
-SHA256: c2404e7d9780ae389c8c918a5008f3774de6e85735653c2bd446f6e591e2293f
+Filename: debs/NFCTools_0.7.16~beta+233_iphoneos-arm64e.deb
+Size: 3561334
+MD5sum: 3b070e50034b2edd99850ded5f0c4ff8
+SHA1: 61cac96907e160ffbf1d6c0989a2c4d0cd90f0c2
+SHA256: 029d088a1f4862dfe55d9a8b0be8cb6be7710dc68f9bfde200eedc31a0e27b98
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctools/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctools/sileo.json
 
 Package: com.iiemb.nfctoolsplus
 Name: NFCTools Plus
-Version: 0.7.15~beta+103
+Version: 0.7.16~beta+110
 Architecture: iphoneos-arm64
 Section: Tweaks
 Priority: optional
@@ -104,7 +104,7 @@ Maintainer: IiemB <dev@local>
 Author: IiemB
 Depends: firmware (>= 15.0), mobilesubstrate
 Recommends: com.opa334.ccsupport
-Installed-Size: 2400
+Installed-Size: 2524
 Icon: https://iiemb.github.io/repo/assets/com.iiemb.nfctoolsplus/icon.png
 Description: Control Center quick-emulate tiles for the NFCTools app
  Adds four Control Center tiles that emulate saved NFC tags from anywhere,
@@ -113,17 +113,17 @@ Description: Control Center quick-emulate tiles for the NFCTools app
  .
  Ships as a tweak only — the NFCTools app itself is installed separately as
  an .ipa through TrollStore.
-Filename: debs/NFCTools_Plus_0.7.15~beta+103_iphoneos-arm64.deb
-Size: 643410
-MD5sum: b99761b3c370cb4dd5d8c141c2c28323
-SHA1: e3123ca3c3b27e085213a522c8f07bf65884db99
-SHA256: b28b549ad53b7fa68e4856a7ddd550d235e839e904157b2cd644c90bdee4ac7a
+Filename: debs/NFCTools_Plus_0.7.16~beta+110_iphoneos-arm64.deb
+Size: 687266
+MD5sum: 9732c6407f28943e00ebf68261a29f34
+SHA1: 15383f771448f1e1b96cb149d64d6749ccfe7b0f
+SHA256: f1d774f51d4dceac3c41cb1f6f124d6c5f97fef24416f782821e61c27ce9f9f3
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctoolsplus/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctoolsplus/sileo.json
 
 Package: com.iiemb.nfctoolsplus
 Name: NFCTools Plus
-Version: 0.7.15~beta+103
+Version: 0.7.16~beta+110
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Priority: optional
@@ -131,7 +131,7 @@ Maintainer: IiemB <dev@local>
 Author: IiemB
 Depends: firmware (>= 15.0), mobilesubstrate
 Recommends: com.opa334.ccsupport
-Installed-Size: 2400
+Installed-Size: 2524
 Icon: https://iiemb.github.io/repo/assets/com.iiemb.nfctoolsplus/icon.png
 Description: Control Center quick-emulate tiles for the NFCTools app
  Adds four Control Center tiles that emulate saved NFC tags from anywhere,
@@ -140,10 +140,10 @@ Description: Control Center quick-emulate tiles for the NFCTools app
  .
  Ships as a tweak only — the NFCTools app itself is installed separately as
  an .ipa through TrollStore.
-Filename: debs/NFCTools_Plus_0.7.15~beta+103_iphoneos-arm64e.deb
-Size: 643370
-MD5sum: 94a8422ca3fd0835d0afa75d9284248b
-SHA1: 04a6b498324e791ddca783283ef54dca070831b6
-SHA256: 4e69a0370a3689ebe445f8f78c995812e03b0cfcd35084881451d5c0d0e136c4
+Filename: debs/NFCTools_Plus_0.7.16~beta+110_iphoneos-arm64e.deb
+Size: 687178
+MD5sum: a7b0490055c251e0c10a74617b44b4b8
+SHA1: 48b04dedbdf8332ab0efdc40f175c9066d3bd584
+SHA256: 5febb0527d8a447ed8872825e17763ff1e8f04c46d3656b738ebf01e846e619c
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctoolsplus/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctoolsplus/sileo.json

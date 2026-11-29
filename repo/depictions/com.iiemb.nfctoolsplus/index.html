@@ -24,7 +24,7 @@
     <div>
       <h1>NFCTools Plus</h1>
       <p class="muted">Control Center quick-emulate tiles for NFCTools</p>
-      <p class="meta"><span class="mono muted">v0.7.15~beta+103</span><span class="badge">Rootless</span><span class="badge">Roothide</span></p>
+      <p class="meta"><span class="mono muted">v0.7.16~beta+110</span><span class="badge">Rootless</span><span class="badge">Roothide</span></p>
     </div>
   </header>
   
@@ -39,9 +39,14 @@
 <ul><li>A rootless (Dopamine, palera1n) or RootHide jailbreak.</li><li>The <strong>NFCTools</strong> app installed separately (via TrollStore).</li><li>An iPhone whose NFC controller supports direct access (e.g. iPhone 12 / 13 and newer). The app's Diagnostics page tells you whether your device can use each feature.</li></ul></section>
   <section class="widget">
     <span class="label">Information</span>
-    <dl class="info"><div><dt>Version</dt><dd>0.7.15~beta+103</dd></div><div><dt>Developer</dt><dd>IiemB</dd></div><div><dt>Section</dt><dd>Tweaks</dd></div><div><dt>Jailbreak</dt><dd>Rootless, Roothide</dd></div><div><dt>Compatibility</dt><dd>iOS 15.0+</dd></div><div><dt>Size</dt><dd>628.3 KB</dd></div><div><dt>Bundle ID</dt><dd>com.iiemb.nfctoolsplus</dd></div></dl>
+    <dl class="info"><div><dt>Version</dt><dd>0.7.16~beta+110</dd></div><div><dt>Developer</dt><dd>IiemB</dd></div><div><dt>Section</dt><dd>Tweaks</dd></div><div><dt>Jailbreak</dt><dd>Rootless, Roothide</dd></div><div><dt>Compatibility</dt><dd>iOS 15.0+</dd></div><div><dt>Size</dt><dd>671.2 KB</dd></div><div><dt>Bundle ID</dt><dd>com.iiemb.nfctoolsplus</dd></div></dl>
   </section>
-  <section class="widget prose"><span class="label">Changelog</span><h3>0.7.15</h3>
+  <section class="widget prose"><span class="label">Changelog</span><h3>0.7.16</h3>
+<p><strong>Added</strong></p>
+<ul><li>Emulated tags now keep what a reader writes to them. If another phone or a reader writes new data to a tag you're emulating, it's saved to that tag right away, and the emulation screen shows "Saved what the reader wrote".</li><li>Test your iPhone's NFC hardware: in Settings › Diagnostics, under NFC Hardware, choose Test with a Tag or Card, or Test with a Reader or Phone. Hold it near your iPhone to check that its NFC chip picks it up. If nothing is detected, it tells you how to check with Apple's own NFC scan.</li><li>Emulating through NFCTools Plus (Control Center tiles, <code>nfctools emulate</code>) now also keeps what a reader writes to the tag. The floating pill shows "Saved what the reader wrote" for a moment, and the app shows the new data the next time you open it.</li><li>New <code>nfctools show &lt;tile | uuid | uid | name&gt;</code> command in NFCTools Plus: shows a saved tag's properties and records, the same as its details in the app. Handy for checking a tag before and after a reader writes to it.</li></ul>
+<p><strong>Changed</strong></p>
+<ul><li>On iOS 15, Diagnostics now shows a warning for Emulating Tags, because emulation on iOS 15 has only been tested on a few iPhones. If you try it, please send a report from Diagnostics.</li><li>Diagnostics now shows iPhone Model as supported for every iPhone in the README's Confirmed Working Devices list, and picks up newly confirmed iPhones without an app update.</li></ul>
+<h3>0.7.15</h3>
 <p><strong>Added</strong></p>
 <ul><li>Diagnostics now warns when another NFC tweak is changing how NFC works on your iPhone. Some of these tweaks can make reading and emulation fail (issue #3).</li></ul>
 <h3>0.7.14</h3>
