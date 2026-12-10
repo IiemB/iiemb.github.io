@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**iiKit** is a set of small tweaks that clean up and improve iOS, all in one package. Turn each feature on or off in **Settings \u203a iiKit**, then tap **Respring Now**.\n\n## Home Screen\n- Hide app and folder labels, plus the TestFlight, \"recently updated\" and offloaded-app dots.\n- Disable the Today View widget page.\n\n## Lock Screen\n- Remove the Flashlight and Camera buttons.\n- Disable the Today View and Camera swipes.\n- Disable the press-and-hold wallpaper switcher.\n- Stop the camera from getting ready when you touch the right edge.\n\n## Appearance\n- Transparent Dock.\n- Transparent Home Bar everywhere. Swipe gestures still work.\n- Pure black OLED keyboard in every app.\n\n## Gestures\n- Double-tap an empty part of the Home Screen or Lock Screen to lock your device.\n- In the App Switcher, pull any app card down to close all apps.\n\n## Phone\n- Silent keypad: no tones when you dial.\n\n## Control Center\n- **Open URL** tile: a 1\u00d71 tile that opens any link you set in Settings \u203a iiKit, such as a website, `shortcuts://` or `prefs:`. Needs CCSupport.\n\nSource code: [github.com/IiemB/iiKit](https://github.com/IiemB/iiKit)",
+          "markdown": "**iiKit** is a set of small tweaks that clean up and improve iOS, all in one package. Turn each feature on or off in **Settings \u203a iiKit**, then tap **Respring Now**.\n\n## Home Screen\n- Hide app and folder labels, plus the TestFlight, \"recently updated\" and offloaded-app dots.\n- Disable the Today View widget page.\n\n## App Library\n- Turn off the swipe into the App Library.\n- An \"App Library\" icon for your Dock opens it with a tap, like an app drawer.\n\n## Lock Screen\n- Remove the Flashlight button, the Camera button, or both.\n- Disable the Today View and Camera swipes.\n- Disable the press-and-hold wallpaper switcher.\n- Stop the camera from getting ready when you touch the right edge.\n\n## Appearance\n- Transparent Dock.\n- Transparent Home Bar everywhere. Swipe gestures still work.\n- Pure black OLED keyboard in every app.\n\n## Gestures\n- Double-tap an empty part of the Home Screen or Lock Screen to lock your device.\n- In the App Switcher, pull any app card down to close all apps.\n\n## Phone\n- Silent keypad: no tones when you dial.\n\n## Control Center\n- **Open URL** tile: a 1\u00d71 tile that opens any link you set in Settings \u203a iiKit, such as a website, `shortcuts://` or `prefs:`. Needs CCSupport.\n\nSource code: [github.com/IiemB/iiKit](https://github.com/IiemB/iiKit)",
           "useSpacing": true
         },
         {
@@ -23,7 +23,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.1"
+          "text": "1.0.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -48,7 +48,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Size",
-          "text": "43.4 KB"
+          "text": "83.5 KB"
         },
         {
           "class": "DepictionTableTextView",
@@ -64,7 +64,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "## 1.0.1\n\n**Changed**\n- New iiKit icon in Sileo, Zebra and the repo page.\n\n## 1.0.0\n\n**Initial release**\n- Clean Home Screen and Lock Screen: hide labels and dots, remove the Today View, Flashlight and Camera buttons.\n- Transparent Dock and Home Bar, plus a pure black OLED keyboard.\n- Double-tap to sleep, swipe down to close all apps, silent Phone keypad and an Open URL Control Center tile.",
+          "markdown": "## 1.0.3\n\n**Changed**\n- Every option is now off on a fresh install, so you choose what to turn on. Updating keeps your current settings.\n\n**Added**\n- App Library drawer: turn off the swipe into the App Library, and use the new \"App Library\" icon in your Dock to open it with a tap. When the Dock icon switch is off, the icon is hidden.\n\n## 1.0.2\n\n**Changed**\n- The Lock Screen Flashlight and Camera buttons now have separate switches, so you can remove one and keep the other. If you had turned off the old combined switch, both new switches start off too.\n\n## 1.0.1\n\n**Changed**\n- New iiKit icon in Sileo, Zebra and the repo page.\n\n## 1.0.0\n\n**Initial release**\n- Clean Home Screen and Lock Screen: hide labels and dots, remove the Today View, Flashlight and Camera buttons.\n- Transparent Dock and Home Bar, plus a pure black OLED keyboard.\n- Double-tap to sleep, swipe down to close all apps, silent Phone keypad and an Open URL Control Center tile.",
           "useSpacing": true
         }
       ]
