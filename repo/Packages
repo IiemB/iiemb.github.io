@@ -44,7 +44,7 @@ SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.iikit/sileo.js
 
 Package: com.iiemb.nfctools
 Name: NFCTools
-Version: 0.7.17~beta+234
+Version: 0.7.18+235
 Architecture: iphoneos-arm64
 Section: Applications
 Priority: optional
@@ -60,17 +60,17 @@ Description: NFC diagnostics, virtual tag emulation and magic-card cloning
  The Control Center tiles and CLI come from the separate NFCTools Plus package,
  which depends on this one.
 Icon: https://iiemb.github.io/repo/assets/com.iiemb.nfctools/icon.png
-Filename: debs/NFCTools_0.7.17~beta+234_iphoneos-arm64.deb
-Size: 3565014
-MD5sum: 3c65d8b8fb9aeed5999fb9fa3e4602a1
-SHA1: fb1a0188e6ebf67da2489beed2df6a330eaad5cc
-SHA256: b7d9636c20d84c04a956cb23706c936c6354b1999dd41fd6b58f3ff84d23b86b
+Filename: debs/NFCTools_0.7.18+235_iphoneos-arm64.deb
+Size: 3564872
+MD5sum: b2ea35a161420ea6ec538e135da10668
+SHA1: 791621f9c2a62cae10aab010d27a17d4ac2e7938
+SHA256: 1dc3ff6bb0e74f1f8ef712a4a24b319da098616173add1bd7bc10b004e73bfd4
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctools/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctools/sileo.json
 
 Package: com.iiemb.nfctools
 Name: NFCTools
-Version: 0.7.17~beta+234
+Version: 0.7.18+235
 Architecture: iphoneos-arm64e
 Section: Applications
 Priority: optional
@@ -86,17 +86,17 @@ Description: NFC diagnostics, virtual tag emulation and magic-card cloning
  The Control Center tiles and CLI come from the separate NFCTools Plus package,
  which depends on this one.
 Icon: https://iiemb.github.io/repo/assets/com.iiemb.nfctools/icon.png
-Filename: debs/NFCTools_0.7.17~beta+234_iphoneos-arm64e.deb
-Size: 3564980
-MD5sum: 6674347dde0787bee65824570498ed48
-SHA1: 5aeedda6095cb2cd4b898a2b1033b5acd093e49c
-SHA256: 1edbd82a6725ea6ccf88334c57942c9dd72dc55abdc521ea710b2144c35924a8
+Filename: debs/NFCTools_0.7.18+235_iphoneos-arm64e.deb
+Size: 3564832
+MD5sum: ae6d74d7912bcf4e3a6533e3ab5c6a83
+SHA1: 61ce843f56da31e8057fc65fce18a3a7c1aa14da
+SHA256: 626a029cd2e52445ec68a48681c175d61edf026e203921b992fd17dedc9fbe93
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctools/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctools/sileo.json
 
 Package: com.iiemb.nfctoolsplus
 Name: NFCTools Plus
-Version: 0.7.17~beta+111
+Version: 0.7.18+112
 Architecture: iphoneos-arm64
 Section: Tweaks
 Priority: optional
@@ -113,17 +113,17 @@ Description: Control Center quick-emulate tiles for the NFCTools app
  .
  Ships as a tweak only — the NFCTools app itself is installed separately as
  an .ipa through TrollStore.
-Filename: debs/NFCTools_Plus_0.7.17~beta+111_iphoneos-arm64.deb
-Size: 687580
-MD5sum: 58410b04414f93537b3330428ff0688a
-SHA1: 4cb323d8560bdd57d8546ec18d08193bc11370db
-SHA256: d0aea9f20ec5d6a5cebe98ee4b03930090b2a6a136796c77ce36d9079e511d81
+Filename: debs/NFCTools_Plus_0.7.18+112_iphoneos-arm64.deb
+Size: 688630
+MD5sum: 27eb5c72fa54ee52130a607bdaa82bc9
+SHA1: 38f9f29495fac0cda180ffe67a271fcef9705fc6
+SHA256: 25b615daf20ca9cee684bea35c4d73310349971b110e16e96231fb09c79551e7
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctoolsplus/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctoolsplus/sileo.json
 
 Package: com.iiemb.nfctoolsplus
 Name: NFCTools Plus
-Version: 0.7.17~beta+111
+Version: 0.7.18+112
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Priority: optional
@@ -140,10 +140,10 @@ Description: Control Center quick-emulate tiles for the NFCTools app
  .
  Ships as a tweak only — the NFCTools app itself is installed separately as
  an .ipa through TrollStore.
-Filename: debs/NFCTools_Plus_0.7.17~beta+111_iphoneos-arm64e.deb
-Size: 687476
-MD5sum: 6859472ccfe6a08d3574cd7ada93c51a
-SHA1: 0271e43e0f447617f3955c3f189efd76104fbd67
-SHA256: 2ecca283c014e367e3949a641ee37dd4e732828c9cb0f7c9874028a5f8515484
+Filename: debs/NFCTools_Plus_0.7.18+112_iphoneos-arm64e.deb
+Size: 688568
+MD5sum: f9ddfbd341c0c5adfe55674a1f81003b
+SHA1: acf0546e0e693b46af721bc5ba5eba887394c1d0
+SHA256: b422acf56a2f625ba4cf0d7f95f24f871e63848083a650f017318911184dd2b1
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctoolsplus/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.nfctoolsplus/sileo.json

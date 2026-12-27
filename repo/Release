@@ -3,22 +3,22 @@ Label: IiemB Repo
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Mon, 14 Dec 2026 02:18:07 GMT
+Date: Sun, 27 Dec 2026 07:59:40 GMT
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Small, focused iOS tweaks, built and maintained by IiemB.
 MD5Sum:
- 769bf4cc4865e137e14d8896fdad8c7a     7135 Packages
- 5bb4acf202b83659be5e38206aa2f8d9     2275 Packages.bz2
- 725ef67fd66acd97c7cdd500924f5f5c     1922 Packages.gz
- 9fb2316ba875e2653dcb66ac01733b1c     1920 Packages.xz
+ 26c022397e315fd31c7f411c5aadf0bf     7095 Packages
+ a901efc33da035d8ab336b623204f139     2264 Packages.bz2
+ 9e0640ca270d3cba0cd8a4571e3214e3     1916 Packages.gz
+ b51c9c7792c337f6ca334b148de6fcdc     1920 Packages.xz
 SHA1:
- 1baed02f51af4ea47a3d7e335b9af2a590e935c6     7135 Packages
- 1bbca3a92f05a827d2602a15c47c847133b382d2     2275 Packages.bz2
- ef42a96bf0e4c9863e259dc6c2f8216a83f0f5e1     1922 Packages.gz
- 8aa4f6586f29f15f0940180914773cb8c7125a5d     1920 Packages.xz
+ 1fe2dc1f5f46b1a9c3c96c98b90a3b521b8b4de1     7095 Packages
+ c7adc0dad540748f7d3fa315456e5f11ea4d6e8d     2264 Packages.bz2
+ 5b156a8f2837ad06bdbfdc7abe1afbe81d474a5b     1916 Packages.gz
+ 70257778139aa54cb2b7861abab988640534e06f     1920 Packages.xz
 SHA256:
- 7702efacb698d7c7229dfe5c8abe8aebae76d43718caf25ead53d788848a6c70     7135 Packages
- 42e85237d3134795e3f456706dbd4cf7de928b135758437398296e4f17bf8d5c     2275 Packages.bz2
- 10093798e782436f854a90d24d561487065c2a5650e8b79e061d91889e08c59f     1922 Packages.gz
- 45b082b85d6618de3aa4ec4692969b0f2c4bab6bdcd6f533216f995109eaf90e     1920 Packages.xz
+ 6a9785578e72902a6b099345c302e0914304240e122403c0ac1de9f4e3712b6d     7095 Packages
+ 9423ebe09c588d3528e0eea2b7c6398b764431daa6ca67630c7a25fd71d08c0c     2264 Packages.bz2
+ 24e226ae11aec3355a06bda0fbd4ffbf6dbc50c84fc222253b6763458a9890db     1916 Packages.gz
+ cfe7c8ff448190b325c52f7e2874ae6d7435cda99a504b76e74c33a8aea010e8     1920 Packages.xz
