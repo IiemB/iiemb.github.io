@@ -23,7 +23,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.3"
+          "text": "1.0.4"
         },
         {
           "class": "DepictionTableTextView",
@@ -48,7 +48,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Size",
-          "text": "83.5 KB"
+          "text": "85.3 KB"
         },
         {
           "class": "DepictionTableTextView",
@@ -64,7 +64,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "## 1.0.3\n\n**Changed**\n- Every option is now off on a fresh install, so you choose what to turn on. Updating keeps your current settings.\n\n**Added**\n- App Library drawer: turn off the swipe into the App Library, and use the new \"App Library\" icon in your Dock to open it with a tap. When the Dock icon switch is off, the icon is hidden.\n\n## 1.0.2\n\n**Changed**\n- The Lock Screen Flashlight and Camera buttons now have separate switches, so you can remove one and keep the other. If you had turned off the old combined switch, both new switches start off too.\n\n## 1.0.1\n\n**Changed**\n- New iiKit icon in Sileo, Zebra and the repo page.\n\n## 1.0.0\n\n**Initial release**\n- Clean Home Screen and Lock Screen: hide labels and dots, remove the Today View, Flashlight and Camera buttons.\n- Transparent Dock and Home Bar, plus a pure black OLED keyboard.\n- Double-tap to sleep, swipe down to close all apps, silent Phone keypad and an Open URL Control Center tile.",
+          "markdown": "## 1.0.4\n\n**Fixed**\n- Silent Phone Keypad now works in the Phone app and during calls. The switch was on, but the Phone app could not see it.\n- OLED Black Keyboard and Transparent Home Bar had the same problem in many apps and should now follow their switches.\n\n## 1.0.3\n\n**Changed**\n- Every option is now off on a fresh install, so you choose what to turn on. Updating keeps your current settings.\n\n**Added**\n- App Library drawer: turn off the swipe into the App Library, and use the new \"App Library\" icon in your Dock to open it with a tap. When the Dock icon switch is off, the icon is hidden.\n\n## 1.0.2\n\n**Changed**\n- The Lock Screen Flashlight and Camera buttons now have separate switches, so you can remove one and keep the other. If you had turned off the old combined switch, both new switches start off too.\n\n## 1.0.1\n\n**Changed**\n- New iiKit icon in Sileo, Zebra and the repo page.\n\n## 1.0.0\n\n**Initial release**\n- Clean Home Screen and Lock Screen: hide labels and dots, remove the Today View, Flashlight and Camera buttons.\n- Transparent Dock and Home Bar, plus a pure black OLED keyboard.\n- Double-tap to sleep, swipe down to close all apps, silent Phone keypad and an Open URL Control Center tile.",
           "useSpacing": true
         }
       ]

@@ -9,14 +9,14 @@ Replaces: com.iiemb.aiotweaks
 Conflicts: com.iiemb.aiotweaks
 Provides: com.iiemb.aiotweaks
 Architecture: iphoneos-arm64
-Version: 1.0.3
-Installed-Size: 788
+Version: 1.0.4
+Installed-Size: 808
 Icon: https://iiemb.github.io/repo/assets/com.iiemb.iikit/icon.png
-Filename: debs/com.iiemb.iikit_1.0.3_iphoneos-arm64.deb
-Size: 85534
-MD5sum: 23f22caaba7ba04a0844fb75af4603bc
-SHA1: 9e532f4889eb6e9780f3d3f0a5d4ffd81eb49c33
-SHA256: f224509051669a8805a2c843d6544b69edcb24f1369a4d0bd108d40f2bf3180c
+Filename: debs/com.iiemb.iikit_1.0.4_iphoneos-arm64.deb
+Size: 87330
+MD5sum: feb9c1af78f973fcfb15105a94ba850d
+SHA1: fea7c031507545831c42a1efb6e28e3cd81e5745
+SHA256: 67170866683efcb0ce73d8e62a4d093e6414d729cb5d386737f84e3540b1e06e
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.iikit/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.iikit/sileo.json
 
@@ -31,14 +31,14 @@ Replaces: com.iiemb.aiotweaks
 Conflicts: com.iiemb.aiotweaks
 Provides: com.iiemb.aiotweaks
 Architecture: iphoneos-arm64e
-Version: 1.0.3
-Installed-Size: 788
+Version: 1.0.4
+Installed-Size: 808
 Icon: https://iiemb.github.io/repo/assets/com.iiemb.iikit/icon.png
-Filename: debs/com.iiemb.iikit_1.0.3_iphoneos-arm64e.deb
-Size: 85564
-MD5sum: 2a21fae6f6d2153c95a3c276cf693aa0
-SHA1: 36ff52f71fbd90b484b21c976ec1a752c1bd05a8
-SHA256: 977f626a5c02b1a244d5049b6df5f9e74e7dd3728860e7574fedd478efc0191c
+Filename: debs/com.iiemb.iikit_1.0.4_iphoneos-arm64e.deb
+Size: 87308
+MD5sum: 533c2a88839dfb7be5fb06004d2ba194
+SHA1: ccfec6756c582219950f996f495b0dd717c36f6e
+SHA256: e50b2d18d3313093b0b467ff37887e8e4ad3928d3c1f7994a4c3026e97a4fe42
 Depiction: https://iiemb.github.io/repo/depictions/com.iiemb.iikit/
 SileoDepiction: https://iiemb.github.io/repo/depictions/com.iiemb.iikit/sileo.json
 
